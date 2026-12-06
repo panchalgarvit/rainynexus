@@ -7,6 +7,7 @@ import com.rainy.nexus.crate.KeysCommand;
 import com.rainy.nexus.gui.ChatInput;
 import com.rainy.nexus.gui.MenuListener;
 import com.rainy.nexus.rank.RankModule;
+import com.rainy.nexus.util.Banner;
 import com.rainy.nexus.util.Text;
 import net.kyori.adventure.text.Component;
 import org.bukkit.plugin.java.JavaPlugin;
@@ -20,7 +21,7 @@ public final class RainyNexus extends JavaPlugin {
     @Override
     public void onEnable() {
         saveDefaultConfig();
-        getLogger().info("RainyNexus v" + getPluginMeta().getVersion() + " | crafted by Rainy");
+        Banner.print(this);
 
         getServer().getPluginManager().registerEvents(new MenuListener(), this);
 
