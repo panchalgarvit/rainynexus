@@ -1,0 +1,166 @@
+# chance = weight (higher = more common). Preview shows the percent.
+# Reward types (mix freely): items, commands, spawner, keys.
+#   commands: console commands, {player} = winner
+#   spawner : EntityType name. ONLY allowed in the crate with allow-spawners: true
+#   keys    : { crate-id: amount }
+# Enchant levels above vanilla max are capped automatically.
+# Crate ids: lowercase letters, digits, underscore only.
+crates:
+  common:
+    display-name: "&7&lCommon Crate"
+    icon: CHEST
+    rewards:
+      money-500:
+        chance: 35
+        icon: GOLD_NUGGET
+        name: "&e$500"
+        commands: ["eco give {player} 500"]
+      steak:
+        chance: 30
+        items: [{material: COOKED_BEEF, amount: 16}]
+      iron:
+        chance: 20
+        items: [{material: IRON_INGOT, amount: 12}]
+      coal:
+        chance: 10
+        items: [{material: COAL, amount: 32}]
+      rare-key:
+        chance: 5
+        icon: TRIPWIRE_HOOK
+        name: "&9Rare Key"
+        keys: {rare: 1}
+
+  rare:
+    display-name: "&9&lRare Crate"
+    icon: BARREL
+    rewards:
+      money-2000:
+        chance: 35
+        icon: GOLD_INGOT
+        name: "&e$2,000"
+        commands: ["eco give {player} 2000"]
+      diamond:
+        chance: 25
+        items: [{material: DIAMOND, amount: 3}]
+      gold:
+        chance: 20
+        items: [{material: GOLD_INGOT, amount: 24}]
+      xp:
+        chance: 15
+        items: [{material: EXPERIENCE_BOTTLE, amount: 16}]
+      epic-key:
+        chance: 5
+        icon: TRIPWIRE_HOOK
+        name: "&5Epic Key"
+        keys: {epic: 1}
+
+  epic:
+    display-name: "&5&lEpic Crate"
+    icon: ENDER_CHEST
+    rewards:
+      money-5000:
+        chance: 35
+        icon: GOLD_BLOCK
+        name: "&e$5,000"
+        commands: ["eco give {player} 5000"]
+      diamond:
+        chance: 25
+        items: [{material: DIAMOND, amount: 8}]
+      emerald:
+        chance: 20
+        items: [{material: EMERALD, amount: 16}]
+      xp:
+        chance: 15
+        items: [{material: EXPERIENCE_BOTTLE, amount: 32}]
+      legendary-key:
+        chance: 5
+        icon: TRIPWIRE_HOOK
+        name: "&6Legendary Key"
+        keys: {legendary: 1}
+
+  legendary:
+    display-name: "&6&lLegendary Crate"
+    icon: RESPAWN_ANCHOR
+    rewards:
+      money-25000:
+        chance: 35
+        icon: EMERALD_BLOCK
+        name: "&e$25,000"
+        commands: ["eco give {player} 25000"]
+        broadcast: true
+      diamond:
+        chance: 30
+        items: [{material: DIAMOND_BLOCK, amount: 4}]
+      emerald:
+        chance: 25
+        items: [{material: EMERALD_BLOCK, amount: 4}]
+      weapons-key:
+        chance: 10
+        icon: TRIPWIRE_HOOK
+        name: "&cWeapons Key"
+        keys: {weapons: 1}
+        broadcast: true
+
+  weapons:
+    display-name: "&c&lWeapons & Armor Crate"
+    icon: SMITHING_TABLE
+    rewards:
+      sword:
+        chance: 25
+        items:
+          - material: DIAMOND_SWORD
+            name: "&bBladed Edge"
+            enchants: {sharpness: 4, unbreaking: 3}
+      chestplate:
+        chance: 20
+        items:
+          - material: DIAMOND_CHESTPLATE
+            name: "&bGuardian Plate"
+            enchants: {protection: 3, unbreaking: 3}
+      helmet:
+        chance: 20
+        items:
+          - material: DIAMOND_HELMET
+            enchants: {protection: 3, unbreaking: 3}
+      bow:
+        chance: 20
+        items:
+          - material: BOW
+            name: "&bLongshot"
+            enchants: {power: 4, unbreaking: 3}
+      shield:
+        chance: 15
+        items:
+          - material: SHIELD
+            enchants: {unbreaking: 3}
+
+  spawner:
+    display-name: "&2&lSpawner Crate"
+    icon: SPAWNER
+    allow-spawners: true   # only ONE crate may have this
+    hologram:
+      - "{name}"
+      - "&7One spawner per key"
+      - "&7Right-click &8» &fOpen"
+      - "&7Left-click &8» &fPreview"
+    rewards:
+      zombie: {spawner: ZOMBIE, chance: 10, broadcast: true}
+      skeleton: {spawner: SKELETON, chance: 10, broadcast: true}
+      spider: {spawner: SPIDER, chance: 10, broadcast: true}
+      cave_spider: {spawner: CAVE_SPIDER, chance: 10, broadcast: true}
+      silverfish: {spawner: SILVERFISH, chance: 10, broadcast: true}
+      blaze: {spawner: BLAZE, chance: 10, broadcast: true}
+      zombified_piglin: {spawner: ZOMBIFIED_PIGLIN, chance: 10, broadcast: true}
+      magma_cube: {spawner: MAGMA_CUBE, chance: 10, broadcast: true}
+      slime: {spawner: SLIME, chance: 10, broadcast: true}
+      enderman: {spawner: ENDERMAN, chance: 10, broadcast: true}
+      creeper: {spawner: CREEPER, chance: 10, broadcast: true}
+      witch: {spawner: WITCH, chance: 10, broadcast: true}
+      husk: {spawner: HUSK, chance: 10, broadcast: true}
+      stray: {spawner: STRAY, chance: 10, broadcast: true}
+      drowned: {spawner: DROWNED, chance: 10, broadcast: true}
+      iron_golem: {spawner: IRON_GOLEM, chance: 10, broadcast: true}
+      pig: {spawner: PIG, chance: 10, broadcast: true}
+      cow: {spawner: COW, chance: 10, broadcast: true}
+      sheep: {spawner: SHEEP, chance: 10, broadcast: true}
+      chicken: {spawner: CHICKEN, chance: 10, broadcast: true}

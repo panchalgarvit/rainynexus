@@ -1,0 +1,15 @@
+# Chat prefix for plugin messages
+prefix: "&6&lPakSuperMC &8» &7"
+
+# Floating text above crate blocks
+holograms:
+  enabled: true
+  # armor-stand  = works for Bedrock players (Geyser). Safe default.
+  # text-display = nicer on Java. Bedrock rendering not confirmed.
+  mode: armor-stand
+  y-offset: 1.6
+  # {name} = crate display name, {rewards} = number of rewards
+  default-lines:
+    - "{name}"
+    - "&7Right-click &8» &fOpen"
+    - "&7Left-click &8» &fPreview"

@@ -1,0 +1,26 @@
+name: RainyNexus
+version: ${project.version}
+main: com.rainy.nexus.RainyNexus
+api-version: "26.3"
+authors: [Rainy]
+description: Crates with animation, virtual keys, and an in-game LuckPerms rank editor.
+softdepend: [LuckPerms, Essentials]
+commands:
+  crate:
+    description: Crate commands
+    usage: /crate <preview|give|set|remove|list|reload>
+  keys:
+    description: Show your crate keys
+    usage: /keys
+  rankeditor:
+    description: In-game LuckPerms rank editor
+    usage: /rankeditor [setup]
+permissions:
+  rainynexus.crates.use:
+    default: true
+  rainynexus.crates.admin:
+    default: op
+  rainynexus.ranks.editor:
+    default: op
+  rainynexus.ranks.dangerous:
+    default: false
