@@ -30,7 +30,7 @@ public final class ChatInput implements Listener {
     /** Call on the main thread. Callbacks also run on the main thread. */
     public void ask(Player p, String prompt, Consumer<String> onInput, Runnable onCancel) {
         pending.put(p.getUniqueId(), new Pending(onInput, onCancel));
-        Bukkit.getScheduler().runTask(plugin, p::closeInventory);
+        Bukkit.getScheduler().runTask(plugin, () -> p.closeInventory());
         p.sendMessage(plugin.msg(prompt + " &8(type &ccancel &8to abort)"));
     }
 
