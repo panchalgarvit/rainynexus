@@ -153,7 +153,7 @@ public final class RankModule {
         }));
     }
 
-    /** Create the PakSuperMC rank chain and make "default" inherit "member". */
+    /** Create the Re-VilleeSMP rank chain and make "default" inherit "member". */
     public void setupDefaults(Player admin, Runnable then) {
         List<Rank> ranks = List.of(
                 new Rank("member", 10, "&7[Member] "),

@@ -76,7 +76,7 @@ public final class RankListMenu extends Menu {
                             Bukkit.getScheduler().runTask(m.plugin(), () -> new GroupMenu(m, viewer, n).open(viewer)));
                 }, back));
 
-        set(50, Items.make(Material.BEACON, 1, "&6Create PakSuperMC ranks",
+        set(50, Items.make(Material.BEACON, 1, "&6Create Re-VilleeSMP ranks",
                         List.of("&7Creates member > mvp > god > titan >",
                                 "&7eternalmist > admin > owner with prefixes",
                                 "&7and weights. 'default' inherits 'member'.",
